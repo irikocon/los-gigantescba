@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Los Gigantes | Córdoba Natural</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI', sans-serif;
+    background:#0e1b14;
+    color:white;
+    line-height:1.6;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.85)),
+    url("../img/los-gigantes.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    animation:fadeIn 1.5s ease;
+}
+
+.hero-content p{
+    margin-top:20px;
+    font-size:1.3rem;
+    color:#c8facc;
+}
+
+/* CONTENIDO */
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+.section-title{
+    font-size:2rem;
+    margin-bottom:40px;
+    text-align:center;
+    color:#7CFC00;
+}
+
+/* DESCRIPCION */
+
+.description{
+    margin-bottom:60px;
+    font-size:1.1rem;
+    color:#ddd;
+    text-align:center;
+}
+
+/* INFO GRID */
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    margin-bottom:80px;
+}
+
+.card{
+    background:#16261d;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    border:1px solid rgba(124,252,0,0.2);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(124,252,0,0.3);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#7CFC00;
+}
+
+/* RECOMENDACIONES */
+
+.recommendations{
+    background:#14231b;
+    padding:40px;
+    border-radius:20px;
+    margin-bottom:80px;
+    border-left:5px solid #7CFC00;
+}
+
+.recommendations ul{
+    list-style:none;
+}
+
+.recommendations li{
+    margin-bottom:12px;
+    padding-left:25px;
+    position:relative;
+}
+
+.recommendations li::before{
+    content:"🌿";
+    position:absolute;
+    left:0;
+}
+
+/* UBICACION */
+
+.location{
+    text-align:center;
+    margin-bottom:80px;
+}
+
+.map-btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:15px 40px;
+    background:#7CFC00;
+    color:black;
+    font-weight:bold;
+    text-decoration:none;
+    border-radius:50px;
+    transition:0.3s;
+}
+
+.map-btn:hover{
+    background:white;
+    transform:scale(1.05);
+}
+
+/* BOTON VOLVER */
+
+.back{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.back a{
+    padding:15px 40px;
+    background:#7CFC00;
+    color:black;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.back a:hover{
+    background:white;
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+    background:#0b1510;
+    padding:30px 20px;
+    text-align:center;
+    font-size:0.9rem;
+    color:#aaa;
+    border-top:1px solid rgba(124,252,0,0.2);
+}
+
+.creator{
+    color:#7CFC00;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.creator:hover{
+    text-shadow:0 0 10px #7CFC00;
+}
+
+/* ANIMACION */
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Los Gigantes</h1>
+        <p>Rocas monumentales y naturaleza salvaje en Córdoba</p>
+    </div>
+</section>
+
+<section class="container">
+
+    <div class="description">
+        <p>
+        Los Gigantes, ubicados en las Sierras Grandes de Córdoba, son uno de los destinos
+        más impactantes para quienes buscan aventura y conexión con la naturaleza.
+        Sus formaciones rocosas imponentes, senderos y vistas panorámicas hacen
+        de este lugar una experiencia única en la provincia.
+        </p>
+    </div>
+
+    <h2 class="section-title">Información del recorrido</h2>
+
+    <div class="info-grid">
+        <div class="card">
+            <h3>Dificultad</h3>
+            <p>Media a Alta</p>
+        </div>
+
+        <div class="card">
+            <h3>Tiempo estimado</h3>
+            <p>4 a 6 horas</p>
+        </div>
+
+        <div class="card">
+            <h3>Nivel de riesgo</h3>
+            <p>Moderado (zonas rocosas y desniveles)</p>
+        </div>
+    </div>
+
+    <h2 class="section-title">Recomendaciones</h2>
+
+    <div class="recommendations">
+        <ul>
+            <li>Llevar suficiente agua.</li>
+            <li>Usar calzado adecuado para trekking.</li>
+            <li>Revisar el clima antes de salir.</li>
+            <li>No desviarse de los senderos.</li>
+            <li>Evitar ir solo si no conocés la zona.</li>
+        </ul>
+    </div>
+
+    <h2 class="section-title">Ubicación</h2>
+
+    <div class="location">
+        <p>Sierras Grandes, Córdoba, Argentina</p>
+
+        <a href="https://maps.app.goo.gl/4N84DeR4T9UwicSr5" target="_blank" class="map-btn">
+            Ver en Google Maps
+        </a>
+    </div>
+
+    <div class="back">
+        <a href="../index.html">Volver al inicio</a>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Sitio creado por <span class="creator">Irineo Koconos</span></p>
+</footer>
+
+</body>
+</html>
